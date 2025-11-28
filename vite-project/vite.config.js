@@ -7,4 +7,8 @@ export default defineConfig({
     react(),       
     tailwindcss(),
   ],
+  build: {
+    outDir: 'dist', // ← Netlify busca esta carpeta por defecto
+  },
+  base: '/', // ← Importante para que los recursos se carguen correctamente
 });
